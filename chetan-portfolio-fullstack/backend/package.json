@@ -1,0 +1,38 @@
+{
+  "name": "ai-portfolio-backend",
+  "version": "1.0.0",
+  "description": "Backend for an AI-powered interactive developer portfolio (Express, MongoDB Atlas, LangChain.js, Gemini, RAG)",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "seed": "node scripts/seed.js",
+    "ingest": "node scripts/ingest.js",
+    "ingest:db": "node scripts/ingest.js --source=db",
+    "ingest:dry": "node scripts/ingest.js --dry-run"
+  },
+  "author": "Chetan Bachhav",
+  "license": "ISC",
+  "dependencies": {
+    "@langchain/core": "^1.5.6",
+    "@langchain/google-genai": "^2.3.11",
+    "@langchain/mongodb": "^1.3.1",
+    "@langchain/textsplitters": "^1.0.2",
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6",
+    "morgan": "^1.12.1",
+    "nodemailer": "^10.6.7",
+    "zod": "^4.6.7"
+  },
+  "type": "commonjs",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  }
+}

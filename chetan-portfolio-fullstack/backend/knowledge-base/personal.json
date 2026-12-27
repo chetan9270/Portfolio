@@ -1,0 +1,33 @@
+{
+  "fullName": "Chetan Bachhav",
+  "headline": "B.Tech student in Artificial Intelligence and Machine Learning",
+  "summary": "Chetan Bachhav is a B.Tech student in Artificial Intelligence and Machine Learning at Sandip Institute of Research Center, Nashik, with an expected graduation year of 2028.",
+  "currentFocus": "Generative AI, RAG and agentic workflows",
+  "githubUsername": "chetan9270",
+  "socialLinks": {
+    "github": "https://github.com/chetan9270"
+  },
+  "technicalInterests": [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning",
+    "Generative AI",
+    "Large Language Models",
+    "Agentic AI",
+    "LangChain",
+    "LangGraph",
+    "Model Context Protocol (MCP)",
+    "Retrieval-Augmented Generation",
+    "AI Automation",
+    "Backend Development",
+    "MERN Stack"
+  ],
+  "learningJourney": "Currently learning LangChain, LangGraph, Retrieval-Augmented Generation (RAG) and Model Context Protocol (MCP).",
+  
+  "contactMethods": "Visitors can reach Chetan through the contact form in the Contact section of this portfolio website. His public GitHub profile is https://github.com/chetan9270. No public email address or LinkedIn link has been added yet.",
+  "importantNote": "The technology lists in this portfolio are technologies Chetan has explored. They are self-reported and are not claims of expert-level proficiency.",
+  "knownGaps": [
+    "Whether Chetan is currently open to internships, and his internship preferences",
+    "Detailed architecture, challenges and results for individual projects"
+  ]
+}

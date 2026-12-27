@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "mental-health-predictor",
+    "title": "Mental Health Predictor",
+    "featured": true,
+    "description": "An ML-based application that predicts mental-health-related indicators from structured user inputs.",
+    "technologies": [
+      "Python",
+      "Scikit-learn",
+      "FastAPI",
+      "React",
+      "Machine Learning"
+    ],
+    "features": [
+      "Trains a Scikit-learn model on structured inputs",
+      "Serves predictions through a FastAPI backend",
+      "React interface for entering data and viewing results"
+    ],
+    "domains": [
+      "Machine Learning"
+    ],
+    "githubUrl": "https://github.com/chetan9270/Mental-Health-Predictor"
+  },
+  {
+    "slug": "market-pulse",
+    "title": "Market Pulse",
+    "featured": true,
+    "description": "A financial market dashboard that displays market information and tracks assets such as Bitcoin, Ethereum and gold.",
+    "technologies": [
+      "Next.js",
+      "React",
+      "JavaScript",
+      "Financial APIs"
+    ],
+    "features": [
+      "Tracks Bitcoin, Ethereum and gold",
+      "Pulls market data from external APIs"
+    ],
+    "domains": [
+      "Web Development",
+      "Finance"
+    ]
+  },
+  {
+    "slug": "weathergpt",
+    "title": "WeatherGPT",
+    "description": "An AI-based weather project developed in the Smart India Hackathon (SIH) 2026 problem-solving context.",
+    "technologies": [
+      "Artificial Intelligence",
+      "Weather APIs"
+    ],
+    "domains": [
+      "Artificial Intelligence"
+    ],
+    "notes": "The portfolio data does not specify which Machine Learning or Generative AI components, if any, are implemented in this project."
+  },
+  {
+    "slug": "chainsetu",
+    "title": "ChainSetu",
+    "description": "A blockchain forensics platform.",
+    "technologies": [
+      "FastAPI",
+      "PostgreSQL",
+      "Neo4j",
+      "Blockchain Analysis"
+    ],
+    "domains": [
+      "Blockchain",
+      "Backend"
+    ]
+  },
+  {
+    "slug": "smartscan-ai",
+    "title": "SmartScan AI",
+    "description": "An AI-powered product-scanning idea focused on extracting and checking information from packaged product labels.",
+    "technologies": [
+      "AI",
+      "OCR",
+      "Computer Vision"
+    ],
+    "domains": [
+      "Computer Vision",
+      "Artificial Intelligence"
+    ]
+  }
+]
