@@ -21,24 +21,18 @@ const adminRoutes = require("./routes/admin.routes");
 const app = express();
 
 // Behind Render's proxy, req.ip would be the proxy's IP (breaking rate limits) without this.
-app.set("trust proxy", env.TRUST_PROXY);
+
 
 app.use(helmet());
 
-console.log("CLIENT_URLS:", env.CLIENT_URLS);
+
 
 app.use(
   cors({
-    origin(origin, callback) {
-      if (!origin || env.CLIENT_URLS.includes(origin)) return callback(null, true);
-      const error = new Error(`Origin ${origin} is not allowed by CORS`);
-      error.statusCode = 403;
-      return callback(error);
-    },
-    methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+    origin: "https://chetanbachhav-portfolio.onrender.com",
+    methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
     credentials: true,
-    
   })
 );
 
