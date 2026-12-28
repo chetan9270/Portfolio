@@ -67,7 +67,7 @@ app.use("/api/contact", contactRoutes);
 app.use("/api/chat", chatRoutes);
 
 // Protected admin APIs (all writes live here)
-app.use("/api/admin", adminRoutes);
+app.use("/admin", adminRoutes);
 
 app.use(notFound);
 app.use(errorHandler);
