@@ -25,10 +25,11 @@ app.set("trust proxy", env.TRUST_PROXY);
 
 app.use(helmet());
 
+console.log("CLIENT_URLS:", env.CLIENT_URLS);
+
 app.use(
   cors({
     origin(origin, callback) {
-      // No Origin header = Postman/curl/server-to-server: allowed (CORS is a browser rule).
       if (!origin || env.CLIENT_URLS.includes(origin)) return callback(null, true);
       const error = new Error(`Origin ${origin} is not allowed by CORS`);
       error.statusCode = 403;
@@ -37,6 +38,7 @@ app.use(
     methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
     credentials: true,
+    
   })
 );
 
