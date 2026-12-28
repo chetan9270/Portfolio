@@ -18,6 +18,7 @@ const contactRoutes = require("./routes/contact.routes");
 const chatRoutes = require("./routes/chat.routes");
 const adminRoutes = require("./routes/admin.routes");
 
+
 const app = express();
 
 // Behind Render's proxy, req.ip would be the proxy's IP (breaking rate limits) without this.
@@ -29,7 +30,7 @@ app.use(helmet());
 
 app.use(
   cors({
-    origin: "https://chetanbachhav-portfolio.onrender.com",
+    origin:env.CLIENT_URLS,
     methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
     allowedHeaders: ["Content-Type", "Authorization"],
     credentials: true,
