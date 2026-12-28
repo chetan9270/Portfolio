@@ -55,16 +55,16 @@ app.get("/api/health", (req, res) => {
   });
 });
 
-app.use("/api", apiLimiter);
+app.use("/", apiLimiter);
 
 // Public, read-only portfolio APIs
-app.use("/api/profile", profileRoutes);
-app.use("/api/skills", skillRoutes);
-app.use("/api/projects", projectRoutes);
-app.use("/api/experience", experienceRoutes);
-app.use("/api/certifications", certificationRoutes);
-app.use("/api/contact", contactRoutes);
-app.use("/api/chat", chatRoutes);
+app.use("/profile", profileRoutes);
+app.use("/skills", skillRoutes);
+app.use("/projects", projectRoutes);
+app.use("/experience", experienceRoutes);
+app.use("/certifications", certificationRoutes);
+app.use("/contact", contactRoutes);
+app.use("/chat", chatRoutes);
 
 // Protected admin APIs (all writes live here)
 app.use("/admin", adminRoutes);
